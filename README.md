@@ -10,7 +10,7 @@ This project is a modern spin on the classic **20 Questions** game. Using a **lo
 
 ---
 
-## ⚙️ How It Works
+## How It Works
 
 1. **Property Generation:**  
    Mistral-7B was prompted to describe each noun with semantic attributes (e.g., *is it alive?*, *is it edible?*).  
